@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "globalSettings": {
+    "maxSnapshotsThreshold": 190,
+    "minRetainedSnapshots": 24,
+    "emergencyCleanupThreshold": 195,
+    "enableTelemetry": true,
+    "retryPolicy": {
+      "maxRetries": 3,
+      "retryDelaySeconds": 5,
+      "retryStrategy": "exponential"
+    }
+  },
+  "fileShares": [
+    {
+      "storageAccountName": "mystorageaccount",
+      "fileShareName": "myfileshare",
+      "enabled": true,
+      "retentionPolicy": {
+        "type": "gfs",
+        "hourly": {
+          "enabled": true,
+          "retainCount": 48
+        },
+        "daily": {
+          "enabled": true,
+          "retainCount": 30,
+          "retainAtHour": 0
+        },
+        "weekly": {
+          "enabled": true,
+          "retainCount": 12,
+          "retainOnDayOfWeek": "Sunday",
+          "retainAtHour": 0
+        },
+        "monthly": {
+          "enabled": true,
+          "retainCount": 12,
+          "retainOnDayOfMonth": 1,
+          "retainAtHour": 0
+        }
+      },
+      "snapshotMetadata": {
+        "department": "IT",
+        "environment": "production"
+      }
+    },
+    {
+      "storageAccountName": "mystorageaccount2",
+      "fileShareName": "datafileshare",
+      "enabled": true,
+      "retentionPolicy": {
+        "type": "count-based",
+        "maxSnapshots": 100
+      },
+      "snapshotMetadata": {
+        "department": "Engineering",
+        "environment": "production"
+      }
+    }
+  ]
+}

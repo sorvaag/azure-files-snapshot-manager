@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "logging": {
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "excludedTypes": "Request"
+      },
+      "enableLiveMetricsFilters": true
+    },
+    "logLevel": {
+      "default": "Information",
+      "Host.Results": "Error",
+      "Function": "Information",
+      "Host.Aggregator": "Trace",
+      "Azure.Demos.StorageManager": "Information"
+    }
+  },
+  "extensions": {
+    "timers": {
+      "useMonitor": true
+    }
+  },
+  "functionTimeout": "00:10:00"
+}

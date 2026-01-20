@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Azure.Demos.StorageManager": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7121",
+      "launchBrowser": false
+    }
+  }
+}

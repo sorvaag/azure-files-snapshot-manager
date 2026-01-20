@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Azure.Demos.StorageManager.Core.Tests/Azure.Demos.StorageManager.Core.Tests.csproj" />
+  <Project Path="Azure.Demos.StorageManager.Core/Azure.Demos.StorageManager.Core.csproj" />
+  <Project Path="Azure.Demos.StorageManager/Azure.Demos.StorageManager.csproj" />
+</Solution>
